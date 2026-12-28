@@ -50,6 +50,11 @@ WebAssembly 冷启动速度远超 Docker 容器。
 *   **推荐**: **WasmEdge**
 *   **特点**: 支持直接调用底层 GPU/NPU 资源。
 
+### Kubernetes
+在集群中调度 WebAssembly 组件。
+*   **推荐**: **[CNCF wasmCloud](https://github.com/wasmCloud/wasmCloud)**
+*   **特点**: 多租户沙箱，通过 Kubernetes Operator 将组件调度到基于 Wasmtime 的宿主上运行。
+
 ---
 
 ## 对比总结

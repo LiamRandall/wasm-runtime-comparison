@@ -50,6 +50,11 @@ Run LLMs and ML models with portable binaries.
 *   **Recommendation**: **WasmEdge**
 *   **Feature**: Direct GPU/NPU access via plugins.
 
+### Kubernetes
+Schedule WebAssembly components across a cluster.
+*   **Recommendation**: **[CNCF wasmCloud](https://github.com/wasmCloud/wasmCloud)**
+*   **Feature**: Multi-tenant sandbox with a Kubernetes operator that schedules components on hosts built on Wasmtime.
+
 ---
 
 ## Comparison Summary
